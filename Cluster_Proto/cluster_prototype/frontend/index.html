@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instrument Cluster</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="cluster-container">
+        <h1>Automotive Instrument Cluster</h1>
+
+        <div class="gauges">
+            <div class="gauge" id="speedometer">
+                <div class="gauge-label">SPEED</div>
+                <div class="gauge-value" id="speed-value">0</div>
+                <div class="gauge-unit">km/h</div>
+            </div>
+
+            <div class="gauge" id="tachometer">
+                <div class="gauge-label">RPM</div>
+                <div class="gauge-value" id="rpm-value">0</div>
+                <div class="gauge-unit">x1000</div>
+            </div>
+
+            <div class="gauge" id="fuel-gauge">
+                <div class="gauge-label">FUEL</div>
+                <div class="gauge-bar">
+                    <div class="gauge-fill" id="fuel-fill"></div>
+                </div>
+                <div class="gauge-value" id="fuel-value">0%</div>
+            </div>
+
+            <div class="gauge" id="temp-gauge">
+                <div class="gauge-label">TEMP</div>
+                <div class="gauge-value" id="temp-value">0</div>
+                <div class="gauge-unit">&deg;C</div>
+            </div>
+        </div>
+
+        <div class="telltales" id="telltales">
+            <span class="telltale" id="tt-seatbelt" title="Seatbelt">&#9906;</span>
+            <span class="telltale" id="tt-engine" title="Engine Check">&#9881;</span>
+            <span class="telltale" id="tt-fuel" title="Low Fuel">&#9981;</span>
+            <span class="telltale" id="tt-temp" title="High Temp">&#9832;</span>
+            <span class="telltale" id="tt-handbrake" title="Handbrake">P</span>
+        </div>
+
+        <div class="warnings" id="warnings"></div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
